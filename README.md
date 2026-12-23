@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:8a6d1f&height=220&section=header&text=Ameer%20Hamza&fontSize=58&fontColor=f5d67b&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer&descAlignY=60&descSize=22" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:8a6d1f&height=230&section=header&text=Ameer%20Hamza&fontSize=60&fontColor=f5d67b&animation=fadeIn&fontAlignY=36&desc=Frontend%20Developer%20%7C%20React.js%20%E2%80%A2%20JavaScript%20%E2%80%A2%20Tailwind%20CSS&descAlignY=58&descSize=19" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=E3B341&center=true&vCenter=true&width=620&lines=Frontend+Developer;React.js+%E2%80%A2+JavaScript+%E2%80%A2+Tailwind+CSS;Building+fast%2C+responsive+web+interfaces" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=E3B341&center=true&vCenter=true&width=640&lines=Frontend+Developer;Building+fast%2C+responsive+web+interfaces;Turning+designs+into+clean%2C+reusable+components;Always+learning%2C+always+building" alt="Typing SVG" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=ameerhamza-me&label=Profile%20views&color=b8860b&style=flat" alt="profile views" />
+<img src="https://img.shields.io/github/followers/ameerhamza-me?label=Followers&style=flat&color=b8860b&logo=github" alt="followers" />
 
 </div>
 
@@ -16,9 +17,32 @@
 - ⚡ I turn ideas and designs into fast, interactive web experiences that work smoothly across mobile, tablet and desktop
 - 🌱 Always learning new tools and technologies to build better products
 
+## 💡 What I Do
+
+<table align="center">
+<tr>
+<td align="center" width="33%">
+<h3>🎨 UI Development</h3>
+Pixel-perfect, responsive interfaces with React, Tailwind CSS, HTML & CSS
+</td>
+<td align="center" width="33%">
+<h3>🧩 Reusable Components</h3>
+Clean, modular components that scale with the product
+</td>
+<td align="center" width="33%">
+<h3>📱 Responsive Design</h3>
+Smooth experiences across mobile, tablet and desktop
+</td>
+</tr>
+</table>
+
 ## 🛠️ Tech Stack
 
 <div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,js,tailwind,html,css,git,github,vscode&theme=dark" alt="tech stack icons" />
+
+<br/><br/>
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -51,6 +75,28 @@
 
 <img src="https://streak-stats.demolab.com/?user=ameerhamza-me&background=0d1117&border=8a6d1f&stroke=e3b341&ring=e3b341&fire=e3b341&currStreakLabel=e3b341&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ameerhamza-me&bg_color=0d1117&color=e3b341&line=b8860b&point=f5d67b&area=true&area_color=8a6d1f&hide_border=false&border_color=8a6d1f" width="95%" />
+
+</div>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=ameerhamza-me&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" />
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ameerhamza-me/ameerhamza-me/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ameerhamza-me/ameerhamza-me/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ameerhamza-me/ameerhamza-me/output/github-contribution-grid-snake.svg" />
+</picture>
+
 </div>
 
 ## 🤝 Connect With Me
@@ -59,6 +105,10 @@
 
 <a href="https://www.linkedin.com/in/ameer-hamza-395506452/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:contact.hamza.2006@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
 
 </div>
 
