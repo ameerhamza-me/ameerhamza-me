@@ -66,6 +66,13 @@ Smooth experiences across mobile, tablet and desktop
 
 </div>
 
+- 🌦️ **[Ultimate Weather Dashboard](https://github.com/ameerhamza-me/Ultimate-Weather-Dashboard)** — A modern, responsive weather app with real-time weather updates, hourly forecasts, 7-day predictions, smart city search and dynamic backgrounds. Built with JavaScript, HTML & CSS.
+- 🍂 **[EmberLeaf Website](https://github.com/ameerhamza-me/EmberLeaf-Website)** — Scroll-animated multi-page website for an autumn tea & spice brand, with blends, harvests, shopping (21 products, filters, cart & checkout) and store search. Built with HTML, CSS & vanilla JavaScript.
+- 💼 **[My Portfolio](https://github.com/ameerhamza-me/My-Portfolio)** — My personal portfolio website showcasing my projects, skills and experience as a Frontend Developer. Built with HTML, CSS & JavaScript — [live demo](https://my-portfolio-syyniq.vercel.app).
+- 🏋️ **[GYM Website](https://github.com/ameerhamza-me/GYM-Website)** — Responsive gym & fitness website with modern sections for services, membership plans and trainers. Built with HTML, CSS & JavaScript — [live demo](https://gym-website-syyniq.vercel.app).
+- 🛋️ **[Room Decoration](https://github.com/ameerhamza-me/Room-Decoration)** — Elegant room decoration & interior design website with a clean, responsive layout. Built with HTML, CSS & JavaScript — [live demo](https://room-decoration-eta.vercel.app).
+- ⌨️ **[Typing Speed Test](https://github.com/ameerhamza-me/Typing-Speed-Test)** — Interactive typing speed test web app to measure typing speed (WPM) and accuracy. Built with HTML, CSS & JavaScript — [live demo](https://typing-speed-test-beryl.vercel.app).
+
 ## 📊 GitHub Stats
 
 <div align="center">
